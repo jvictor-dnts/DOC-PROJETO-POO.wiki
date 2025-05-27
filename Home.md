@@ -7,9 +7,28 @@
 Este jogo será em 2D, onde o jogador percorre um labirinto com um visual todo inspirado no mundo da tecnologia e das redes. Seu objetivo é ir coletando itens durante o caminho, até conseguir chegar ao destino final. Enquanto avança, o personagem está sempre ali, pensando em como encontrar uma saída, analisando cada caminho. A ideia que queremos transmitir com isso é aquela sensação de estar navegando pelo ciberespaço, buscando a melhor rota até o fim. Assim como na série "Como Vender Drogas Online (Rápido)", onde os personagens também tentavam, de várias maneiras, sair das vendas no mundo digital, procurando uma saída desse "labirinto" que eles mesmos criaram.
 
 - **Objetivo**:
-Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chegar à saída, estimulando o raciocínio do jogador e a tomada de decisão em um ambiente inspirado no ciberespaço.
+Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chegar à saída, estimulando o raciocínio do jogador e a tomada de decisão em um ambiente inspirado no ciberespaço. 
 
 
 ## 2. Descrição Prévia do Projeto
 
 ### O que é o *Labirinto Hacker*?
+O jogador irá controlar um personagem que precisa navegar por uma rede virtual (deep web) em forma de labirinto. a missão é conseguir escapar de sistemas de rastreamento, coletar itens de proteção cibernética como (vpn, moedas virtuais, criptografia). se for pego aparecerá uma mensagem, e o respectivo jogador irá voltar para o começo.
+
+## 2.1 *Funcionalidades Principais* 
+ ***Motor Do Jogo:***
+* Geração do Labirinto
+* Movimentação com obstáculos (WASD, Setas)
+* Armadilhas e Rastreadores
+* Itens Funcionais (vpn, firewall, moedas)
+* Patrulhas e Múltiplas rotas com tempo-limite
+
+** Interface Gráfica:**
+* Renderização do labirinto com visual de rede digital grid com tema cibernéticos
+* Exibição de status: vida, tempo, itens.
+* Tela de ínicio, instruções, pausa, e fim de jogo
+
+**Ideias Extras**
+* Efeitos Sonoros (coletar itens, Quando For pego)
+* Mais Armadilhas e vigilância em níveis Maiores
+* Sistema de Ranking (tempo, e itens Coletados)
