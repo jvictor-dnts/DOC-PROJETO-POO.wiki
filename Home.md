@@ -18,13 +18,14 @@ O jogador irá controlar um personagem que precisa navegar por uma rede virtual 
 ## 2.1 *Funcionalidades Principais* 
  ***Motor Do Jogo:***
 * Geração do Labirinto
-* Movimentação com obstáculos (WASD, Setas)
+* Movimentação do jogador (WASD, Setas)
 * Armadilhas e Rastreadores
 * Itens Funcionais (vpn, firewall, moedas)
 * Patrulhas e Múltiplas rotas com tempo-limite
+* lógica de vitória
 
-** Interface Gráfica:**
-* Renderização do labirinto com visual de rede digital grid com tema cibernéticos
+***Interface Gráfica:***
+* Renderização do labirinto com visual de rede digital grid com tema cibernéticos (rede hacker)
 * Exibição de status: vida, tempo, itens.
 * Tela de ínicio, instruções, pausa, e fim de jogo
 
@@ -32,3 +33,22 @@ O jogador irá controlar um personagem que precisa navegar por uma rede virtual 
 * Efeitos Sonoros (coletar itens, Quando For pego)
 * Mais Armadilhas e vigilância em níveis Maiores
 * Sistema de Ranking (tempo, e itens Coletados)
+* Sistema De Inimigos
+
+## 2.2 Arquitetura do Código
+```txt
+labirinto_hacker/
+├── main.py        # Ponto de entrada do jogo
+├── game.py        # Lógica principal (estado, fases, loop)
+├── maze.py        # Geração e estrutura do labirinto
+├── player.py      # Lógica do personagem e interações
+├── enemies.py     # Algoritmos de patrulhamento/rastreamento
+├── items.py       # Definição dos itens e buffs
+├── ui/
+│   ├── render.py  # Renderização gráfica (elementos do labirinto)
+│   └── sounds.py  # Gerenciamento de sons
+├── utils/
+│   ├── config.py  # Constantes visuais e de jogo
+│   └── scores.py  # Sistema de pontuação e rankings
+```
+
