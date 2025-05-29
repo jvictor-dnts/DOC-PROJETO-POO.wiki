@@ -18,7 +18,6 @@ O jogador irá controlar um personagem que precisa navegar por uma rede virtual 
 ## 2.1 *Funcionalidades Principais* 
  ***Motor Do Jogo:***
 * Geração do Labirinto
-* Movimentação do jogador (WASD, Setas)
 * Armadilhas e Rastreadores
 * Itens Funcionais (vpn, firewall, moedas)
 * Patrulhas e Múltiplas rotas com tempo-limite
@@ -51,4 +50,13 @@ labirinto_hacker/
 │   ├── config.py  # Constantes visuais e de jogo
 │   └── scores.py  # Sistema de pontuação e rankings
 ```
+# ***3. Etapas de Entrega (Cronograma Detalhado)***
+
+***
+
+**Etapa 1: Protótipo Básico (obs: definir tempo)**
+* Implementação da geração do labirinto
+* Renderização do labirinto na tela com visual grid
+* Movimentação dos personagens no mapa
+* Criação da estrutura dos arquivos 
 
