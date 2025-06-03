@@ -54,11 +54,17 @@ labirinto_hacker/
 
 ***
 
-**Etapa 1: Protótipo Básico (obs: definir tempo)**
+***Etapa 1: Protótipo Básico (Mês 1)***
 * Implementação da geração do labirinto
 * Renderização do labirinto na tela com visual grid
 * Movimentação dos personagens no mapa
 * Criação da estrutura dos arquivos 
+
+***Etapa 2: Mecânica do jogo (Mês 2)***
+* implementação dos itens e inimigos
+* lógica de colisões e limite no grid  
+* lógica de pontuação
+
 
 ## 4.Requisitos Técnicos
 ## 4.1 Exemplo de dependências (requirements.txt)
