@@ -60,3 +60,6 @@ labirinto_hacker/
 * Movimentação dos personagens no mapa
 * Criação da estrutura dos arquivos 
 
+## 4.Requisitos Técnicos
+## 4.1 Exemplo de dependências (requirements.txt)
+pygame==
