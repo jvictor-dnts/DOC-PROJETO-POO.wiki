@@ -4,7 +4,7 @@
 - **Tecnologia Utilizada:** Python + Pygame.
  
 - **Descrição**:  
-Este jogo será em 2D, onde o jogador percorre um labirinto com um visual todo inspirado no mundo da tecnologia e das redes. Seu objetivo é ir coletando itens durante o caminho, até conseguir chegar ao destino final. Enquanto avança, o personagem está sempre ali, pensando em como encontrar uma saída, analisando cada caminho. A ideia que queremos transmitir com isso é aquela sensação de estar navegando pelo ciberespaço, buscando a melhor rota até o fim. Assim como na série "Como Vender Drogas Online (Rápido)", onde os personagens também tentavam, de várias maneiras, sair das vendas no mundo digital, procurando uma saída desse "labirinto" que eles mesmos criaram.
+Um jogo 2D onde o jogador explora um labirinto cibernético, coletando itens e evitando armadilhas para chegar ao destino final. Inspirado na série Como Vender Drogas Online (Rápido) e com alguns conceitos de pacman.
 
 - **Objetivo**:
 Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chegar à saída, estimulando o raciocínio do jogador e a tomada de decisão em um ambiente inspirado no ciberespaço. 
@@ -14,6 +14,9 @@ Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chega
 
 ### O que é o *Labirinto Hacker*?
 O jogador irá controlar um personagem que precisa navegar por uma rede virtual (deep web) em forma de labirinto. a missão é conseguir escapar de sistemas de rastreamento, coletar itens de proteção cibernética como (vpn, moedas virtuais, criptografia). se for pego aparecerá uma mensagem, e o respectivo jogador irá voltar para o começo.
+
+**curiosidade:**
+A deep web, inspiração para este jogo, é a parte da internet que não aparece nos mecanismos de busca.e de díficil acesso, canto perfeito para se passar a dinâmica do jogo.
 
 ## 2.1 *Funcionalidades Principais* 
  ***Motor Do Jogo:***
@@ -63,9 +66,25 @@ labirinto_hacker/
 ***Etapa 2: Mecânica do jogo (Mês 2)***
 * implementação dos itens e inimigos
 * lógica de colisões e limite no grid  
-* lógica de pontuação
+* sistema de pontuação
+* teste básicos de jogabilidade
+
+***Etapa 3: Polimento (Mês 3-4)***
+* Tela de inicio, game over, pause
+* Ranking de Pontuação (tempo) 
+* Efeitos Sonoros e Música ambiente
+* Ajustes De Níveis
+* adicionar easter egg
+* implementação de comando de voz
+
+***Etapa 4: Teste e Entrega Final (Mês 5-6)***
+* Correção De Bugs e Otimização
+* melhoria do comando de voz
+* Teste de Usabilidade
+* Revisão Geral e Documentação final
 
 
 ## 4.Requisitos Técnicos
 ## 4.1 Exemplo de dependências (requirements.txt)
-pygame==
+`pygame == 2.6.0 ou 2.5.2`
+`numpy == 1.26.4 #Matriz do Labirinto`
