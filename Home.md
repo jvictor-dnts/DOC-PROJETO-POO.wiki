@@ -67,7 +67,7 @@ labirinto_hacker/
 * Implementação dos itens e inimigos
 * Lógica de colisões e limite no grid  
 * Sistema de pontuação
-* teste básicos de jogabilidade
+* Teste básicos de jogabilidade
 
 ***Etapa 3: Polimento (Mês 3-4)***
 * Tela de inicio, game over, pause
