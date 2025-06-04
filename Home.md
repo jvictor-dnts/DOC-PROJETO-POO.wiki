@@ -64,9 +64,9 @@ labirinto_hacker/
 * Criação da estrutura dos arquivos 
 
 ***Etapa 2: Mecânica do jogo (Mês 2)***
-* implementação dos itens e inimigos
-* lógica de colisões e limite no grid  
-* sistema de pontuação
+* Implementação dos itens e inimigos
+* Lógica de colisões e limite no grid  
+* Sistema de pontuação
 * teste básicos de jogabilidade
 
 ***Etapa 3: Polimento (Mês 3-4)***
@@ -74,12 +74,12 @@ labirinto_hacker/
 * Ranking de Pontuação (tempo) 
 * Efeitos Sonoros e Música ambiente
 * Ajustes De Níveis
-* adicionar easter egg
-* implementação de comando de voz
+* Adicionar easter egg
+* Possível implementação do comando de voz
 
 ***Etapa 4: Teste e Entrega Final (Mês 5-6)***
 * Correção De Bugs e Otimização
-* melhoria do comando de voz
+* Melhorias no comando de voz
 * Teste de Usabilidade
 * Revisão Geral e Documentação final
 
