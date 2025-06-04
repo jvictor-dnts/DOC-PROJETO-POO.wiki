@@ -1,10 +1,10 @@
-# Documentação do Projeto: **Labirinto Hacker em Python com Pygame**
+# Documentação do Projeto: **DataMaze Escape em Python com Pygame**
 ---
 ## 1. Visão Geral <br>
 - **Tecnologia Utilizada:** Python + Pygame.
  
 - **Descrição**:  
-Um jogo 2D onde o jogador explora um labirinto cibernético, coletando itens e evitando armadilhas para chegar ao destino final. Inspirado na série Como Vender Drogas Online (Rápido) e com alguns conceitos de pacman.
+Um jogo 2D onde o jogador explora um labirinto cibernético, coletando itens e evitando armadilhas para chegar ao destino final. Este jogo é inspirado na série: "Como Vender Drogas Online (Rápido)" da Netflix, e com alguns conceitos do jogo "Pacman".
 
 - **Objetivo**:
 Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chegar à saída, estimulando o raciocínio do jogador e a tomada de decisão em um ambiente inspirado no ciberespaço. 
@@ -12,11 +12,11 @@ Desenvolver um jogo em 2D onde o foco é coletar pedidos em um labirinto e chega
 
 ## 2. Descrição Prévia do Projeto
 
-### O que é o *Labirinto Hacker*?
+### O que é o *DataMaze Escape*?
 O jogador irá controlar um personagem que precisa navegar por uma rede virtual (deep web) em forma de labirinto. a missão é conseguir escapar de sistemas de rastreamento, coletar itens de proteção cibernética como (vpn, moedas virtuais, criptografia). se for pego aparecerá uma mensagem, e o respectivo jogador irá voltar para o começo.
 
-**curiosidade:**
-A deep web, inspiração para este jogo, é a parte da internet que não aparece nos mecanismos de busca.e de díficil acesso, canto perfeito para se passar a dinâmica do jogo.
+**Curiosidade:**
+A deep web, inspiração para este jogo, é a parte da internet que não aparece nos mecanismos de busca e de díficil acesso, canto perfeito para se passar a dinâmica do jogo.
 
 ## 2.1 *Funcionalidades Principais* 
  ***Motor Do Jogo:***
