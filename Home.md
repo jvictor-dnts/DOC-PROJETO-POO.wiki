@@ -60,6 +60,7 @@ labirinto_hacker/
 ***Etapa 1: Protótipo Básico (Mês 1)***
 * Implementação da geração do labirinto
 * Renderização do labirinto na tela com visual grid
+* Implementação do Personagem no Labirinto
 * Movimentação dos personagens no mapa
 * Criação da estrutura dos arquivos 
 
@@ -75,7 +76,7 @@ labirinto_hacker/
 * Efeitos Sonoros e Música ambiente
 * Ajustes De Níveis
 * Adicionar easter egg
-* Possível implementação do comando de voz
+* Implementação do comando de voz
 
 ***Etapa 4: Teste e Entrega Final (Mês 5-6)***
 * Correção De Bugs e Otimização
