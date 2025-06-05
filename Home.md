@@ -87,5 +87,5 @@ labirinto_hacker/
 
 ## 4.Requisitos Técnicos
 ## 4.1 Exemplo de dependências (requirements.txt)
-`pygame == 2.6.0 ou 2.5.2`
+`pygame == 2.6.0 ou 2.5.2` <br>
 `numpy == 1.26.4 #Matriz do Labirinto`
