@@ -35,7 +35,7 @@ A deep web, inspiração para este jogo, é a parte da internet que não aparece
 * Efeitos Sonoros (coletar itens, Quando For pego)
 * Mais Armadilhas e vigilância em níveis Maiores
 * Sistema de Ranking (tempo, e itens Coletados)
-* Sistema De Inimigos
+* Sistema De Inimigos (possibilidade de IA)
 
 ## 2.2 Arquitetura do Código
 ```txt
@@ -45,6 +45,7 @@ labirinto_hacker/
 ├── maze.py        # Geração e estrutura do labirinto
 ├── player.py      # Lógica do personagem e interações
 ├── enemies.py     # Algoritmos de patrulhamento/rastreamento
+     ├── ia.py     # Implementação de inteligência artificial(sistema de inimigos)
 ├── items.py       # Definição dos itens e buffs
 ├── ui/
 │   ├── render.py  # Renderização gráfica (elementos do labirinto)
